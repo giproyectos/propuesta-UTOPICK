@@ -1,0 +1,1095 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Propuesta Comercial BACORD — UTOPICK LAB S.A.S.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<style>
+:root {
+  --navy:    #1b3462;
+  --navy2:   #0f2040;
+  --orange:  #ef9422;
+  --yellow:  #ffc72c;
+  --lb:      #A9D7E0;
+  --xlb:     #E3F6F9;
+  --green:   #169e49;
+  --gfill:   #E8F5E9;
+  --gdark:   #0a5e2a;
+  --text:    #1a1a2e;
+  --muted:   #5a6a7a;
+  --border:  #e2e8f0;
+  --white:   #ffffff;
+  --lgray:   #f7f8fa;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Inter', sans-serif; color: var(--text); background: var(--white); font-size: 15px; line-height: 1.65; -webkit-font-smoothing: antialiased; }
+
+@media print {
+  .no-print { display: none !important; }
+  body { font-size: 12px; }
+  .section { padding: 32px 0; }
+  .cover { min-height: auto; page-break-after: always; }
+  a { color: inherit; text-decoration: none; }
+}
+
+.header-bar { background: var(--navy2); padding: 13px 48px; display: flex; align-items: center; justify-content: space-between; position: sticky; top: 0; z-index: 100; box-shadow: 0 2px 24px rgba(0,0,0,.3); }
+.header-logo-name { color: white; font-weight: 800; font-size: 17px; letter-spacing: .4px; line-height: 1; }
+.header-logo-sub { color: var(--lb); font-size: 9.5px; font-weight: 600; letter-spacing: 2.5px; text-transform: uppercase; display: block; margin-top: 3px; }
+.header-badge { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); color: rgba(255,255,255,.7); font-size: 10.5px; font-weight: 600; padding: 5px 14px; border-radius: 100px; letter-spacing: .5px; text-transform: uppercase; }
+.print-btn { background: var(--orange); color: white; border: none; padding: 8px 20px; border-radius: 6px; font-weight: 700; font-size: 12px; cursor: pointer; transition: background .2s; font-family: 'Inter', sans-serif; margin-left: 14px; letter-spacing: .3px; }
+.print-btn:hover { background: #d4841c; }
+
+.section { padding: 80px 48px; }
+.container { max-width: 1080px; margin: 0 auto; }
+.overline { font-size: 11px; font-weight: 700; letter-spacing: 3.5px; text-transform: uppercase; color: var(--orange); margin-bottom: 12px; }
+.overline.light { color: var(--lb); }
+.sec-title { font-size: clamp(1.8rem, 3.5vw, 2.4rem); font-weight: 900; color: var(--navy); margin-bottom: 14px; letter-spacing: -.5px; line-height: 1.1; }
+.sec-title.white { color: white; }
+.sec-sub { color: var(--muted); max-width: 640px; margin-bottom: 44px; font-size: 15px; line-height: 1.75; }
+hr.div { border: none; border-top: 1.5px solid var(--border); margin: 0; }
+
+.cover { background: linear-gradient(140deg, #0d1f3c 0%, #1b3462 55%, #1b3462 100%); padding: 90px 48px 80px; min-height: 94vh; display: flex; flex-direction: column; justify-content: center; position: relative; overflow: hidden; }
+.cover::before { content: ''; position: absolute; top: -120px; right: -80px; width: 600px; height: 600px; background: radial-gradient(circle, rgba(239,148,34,.18) 0%, transparent 65%); pointer-events: none; }
+.cover::after { content: ''; position: absolute; bottom: -100px; left: -60px; width: 400px; height: 400px; background: radial-gradient(circle, rgba(169,215,224,.1) 0%, transparent 65%); pointer-events: none; }
+.cover-overline { font-size: 11px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); margin-bottom: 18px; }
+.cover-title { font-size: clamp(2.8rem, 7vw, 5rem); font-weight: 900; color: white; line-height: 1.02; letter-spacing: -1px; margin-bottom: 10px; }
+.cover-title em { color: var(--orange); font-style: normal; }
+.cover-subtitle { font-size: 1.05rem; color: rgba(255,255,255,.55); max-width: 500px; margin-bottom: 52px; line-height: 1.75; font-weight: 400; }
+.cover-card { background: rgba(255,255,255,.06); backdrop-filter: blur(10px); border-radius: 16px; border: 1px solid rgba(255,255,255,.12); padding: 32px 36px; max-width: 540px; }
+.cover-card-title { font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--orange); margin-bottom: 22px; }
+.cover-row { display: flex; gap: 0; margin-bottom: 11px; align-items: flex-start; }
+.cover-row:last-child { margin-bottom: 0; }
+.cr-label { font-weight: 600; color: rgba(255,255,255,.4); min-width: 140px; flex-shrink: 0; font-size: 13px; }
+.cr-value { color: rgba(255,255,255,.9); font-size: 13px; }
+
+.stats-strip { background: var(--orange); padding: 0; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.stat-item { padding: 28px 24px; text-align: center; border-right: 1px solid rgba(255,255,255,.2); }
+.stat-item:last-child { border-right: none; }
+.stat-num { font-size: 2.6rem; font-weight: 900; color: white; line-height: 1; letter-spacing: -1px; }
+.stat-label { font-size: 11px; color: rgba(255,255,255,.8); margin-top: 5px; font-weight: 600; text-transform: uppercase; letter-spacing: 1.5px; }
+
+.features-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.feature-card { background: white; border-radius: 14px; padding: 28px 24px; border: 1.5px solid var(--border); border-top: 4px solid var(--navy); box-shadow: 0 2px 16px rgba(27,52,98,.06); transition: transform .2s, box-shadow .2s; }
+.feature-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(27,52,98,.13); }
+.feature-icon { width: 46px; height: 46px; background: var(--xlb); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 21px; margin-bottom: 16px; }
+.feature-name { font-size: 14px; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+.feature-desc { font-size: 13px; color: var(--muted); line-height: 1.6; }
+
+.ba-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.ba-card { border-radius: 14px; padding: 32px 28px; }
+.ba-card.before { background: #f8f0eb; border: 1.5px solid #e8c9a8; }
+.ba-card.after { background: var(--gfill); border: 1.5px solid #a8d8b8; }
+.ba-head { display: flex; align-items: center; gap: 10px; margin-bottom: 20px; }
+.ba-badge { font-size: 11px; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; padding: 4px 12px; border-radius: 100px; }
+.ba-badge.before { background: #e8c9a8; color: #7a4510; }
+.ba-badge.after { background: #a8d8b8; color: var(--gdark); }
+.ba-list { list-style: none; }
+.ba-list li { font-size: 13.5px; line-height: 1.6; margin-bottom: 12px; padding-left: 22px; position: relative; }
+.ba-card.before .ba-list li { color: #7a4510; }
+.ba-card.after .ba-list li { color: var(--gdark); font-weight: 500; }
+.ba-list li::before { position: absolute; left: 0; top: 1px; font-size: 14px; }
+.ba-card.before .ba-list li::before { content: '✗'; color: #c0622a; }
+.ba-card.after .ba-list li::before { content: '✓'; color: var(--green); }
+
+.risks-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-bottom: 40px; }
+.risk-card { background: white; border-radius: 14px; padding: 28px 24px; border: 1.5px solid var(--border); border-left: 5px solid var(--orange); box-shadow: 0 2px 12px rgba(0,0,0,.05); }
+
+.table-wrap { overflow-x: auto; border-radius: 12px; border: 1.5px solid var(--border); margin-bottom: 32px; box-shadow: 0 2px 12px rgba(27,52,98,.05); }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+thead th { background: var(--navy); color: white; font-weight: 600; padding: 14px 16px; text-align: left; font-size: 13px; white-space: nowrap; }
+tbody tr { border-bottom: 1px solid var(--border); }
+tbody tr:last-child { border-bottom: none; }
+tbody td { padding: 13px 16px; vertical-align: top; }
+tbody tr:nth-child(even) td { background: var(--lgray); }
+.td-r { text-align: right; font-weight: 600; }
+tr.total td { background: var(--gfill) !important; color: var(--gdark); font-weight: 700; border-top: 2px solid var(--green); }
+tr.total td:last-child { color: var(--green); }
+.note-tag { display: inline-block; background: var(--xlb); color: var(--navy); font-size: 10.5px; font-weight: 600; padding: 2px 9px; border-radius: 100px; margin-left: 7px; letter-spacing: .5px; text-transform: uppercase; vertical-align: middle; }
+.zero { color: var(--muted); font-style: italic; }
+
+.config-card { background: white; border-radius: 16px; border: 2px solid var(--green); overflow: hidden; box-shadow: 0 4px 32px rgba(22,158,73,.1); }
+.config-header { background: var(--green); padding: 18px 28px; display: flex; align-items: center; gap: 14px; }
+.config-grid { display: grid; grid-template-columns: 1fr 1fr; }
+.config-row { display: flex; flex-direction: column; padding: 16px 24px; border-bottom: 1px solid #d4edda; border-right: 1px solid #d4edda; }
+.config-row:nth-child(even) { border-right: none; }
+.config-row.full { grid-column: 1/-1; border-right: none; }
+.config-row:nth-last-child(-n+2) { border-bottom: none; }
+.config-lbl { font-size: 10.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gdark); margin-bottom: 4px; }
+.config-val { font-size: 14px; color: var(--text); font-weight: 500; }
+
+.comp-header { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+.comp-num { width: 52px; height: 52px; background: var(--navy); border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 22px; font-weight: 900; color: white; flex-shrink: 0; }
+.comp-title { font-size: 1.4rem; font-weight: 800; color: var(--navy); letter-spacing: -.3px; }
+.comp-subtitle { font-size: 13px; color: var(--muted); margin-top: 3px; }
+
+.callout { background: var(--navy); border-radius: 14px; padding: 24px 28px; margin-bottom: 28px; display: flex; align-items: flex-start; gap: 18px; }
+.callout-icon { font-size: 26px; flex-shrink: 0; margin-top: 2px; }
+.callout p { color: rgba(255,255,255,.8); font-size: 14px; line-height: 1.7; margin: 0; }
+.callout strong { color: white; }
+
+.growth-banner { border-radius: 16px; overflow: hidden; margin-bottom: 28px; box-shadow: 0 4px 32px rgba(27,52,98,.2); }
+.growth-banner-top { background: linear-gradient(135deg, var(--navy2) 0%, var(--navy) 100%); padding: 32px 36px; display: flex; justify-content: space-between; align-items: center; gap: 32px; flex-wrap: wrap; }
+.growth-banner-badge { font-size: 10px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--lb); background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.15); padding: 4px 12px; border-radius: 100px; display: inline-block; margin-bottom: 12px; }
+.growth-banner-price { font-size: 3rem; font-weight: 900; color: white; line-height: 1; letter-spacing: -1px; }
+.growth-banner-price-sub { font-size: 14px; font-weight: 400; color: rgba(255,255,255,.5); margin-top: 5px; }
+.growth-banner-desc { color: rgba(255,255,255,.75); font-size: 14px; line-height: 1.75; max-width: 480px; }
+
+.includes-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 32px; }
+.include-item { display: flex; gap: 12px; align-items: flex-start; padding: 15px 16px; background: var(--lgray); border-radius: 11px; border-left: 3px solid var(--green); }
+.include-item.highlight { background: var(--navy); border-left-color: var(--yellow); }
+.include-check { font-weight: 700; font-size: 15px; flex-shrink: 0; color: var(--green); }
+.include-item.highlight .include-check { color: var(--yellow); }
+.include-title { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 2px; }
+.include-item.highlight .include-title { color: white; }
+.include-desc { font-size: 12px; color: var(--muted); line-height: 1.5; }
+.include-item.highlight .include-desc { color: rgba(255,255,255,.55); }
+
+.addons-grid3 { display: grid; grid-template-columns: repeat(3,1fr); gap: 14px; }
+.addon-card { background: white; border: 1.5px solid var(--border); border-radius: 12px; padding: 20px 22px; }
+.addon-lbl { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; color: var(--orange); }
+.addon-price { font-size: 1.4rem; font-weight: 800; color: var(--navy); margin-bottom: 6px; }
+.addon-price span { font-size: 13px; font-weight: 500; color: var(--muted); }
+.addon-desc { font-size: 12.5px; color: var(--muted); line-height: 1.55; }
+
+.impl-track { display: grid; grid-template-columns: 1fr 40px 1fr 40px 1fr; align-items: start; gap: 0; }
+.impl-arrow { display: flex; align-items: center; justify-content: center; padding-top: 44px; }
+.impl-arrow span { font-size: 22px; color: var(--yellow); }
+.impl-phase { background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.13); border-radius: 16px; padding: 28px 24px; }
+.impl-phase-num { width: 44px; height: 44px; background: var(--orange); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 900; color: white; margin-bottom: 16px; }
+.impl-phase-name { font-size: 16px; font-weight: 800; color: white; margin-bottom: 5px; }
+.impl-phase-duration { font-size: 11px; font-weight: 600; color: var(--yellow); text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 18px; }
+.impl-phase-list { list-style: none; }
+.impl-phase-list li { font-size: 13px; color: rgba(255,255,255,.7); margin-bottom: 9px; padding-left: 16px; position: relative; line-height: 1.5; }
+.impl-phase-list li::before { content: ''; position: absolute; left: 0; top: 7px; width: 6px; height: 6px; border-radius: 50%; background: var(--yellow); }
+
+.inv-hero { background: linear-gradient(135deg, var(--navy2) 0%, var(--navy) 100%); border-radius: 20px; padding: 52px 48px; margin-bottom: 32px; position: relative; overflow: hidden; }
+.inv-hero::before { content: ''; position: absolute; top: -60px; right: -40px; width: 300px; height: 300px; background: radial-gradient(circle, rgba(239,148,34,.2) 0%, transparent 60%); }
+.inv-hero-grid { display: grid; grid-template-columns: 1fr 1px 1fr 1px 1fr; gap: 0; position: relative; z-index: 1; }
+.inv-hero-divider { background: rgba(255,255,255,.12); }
+.inv-hero-item { text-align: center; padding: 12px 32px; }
+.inv-hero-lbl { font-size: 10px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; color: var(--lb); margin-bottom: 10px; }
+.inv-hero-val { font-size: 2.6rem; font-weight: 900; color: white; line-height: 1; letter-spacing: -1px; }
+.inv-hero-val em { color: var(--yellow); font-style: normal; }
+.inv-hero-note { font-size: 12px; color: rgba(255,255,255,.4); margin-top: 6px; }
+
+.steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.step-card { background: white; border-radius: 14px; padding: 32px 28px; border: 1.5px solid var(--border); box-shadow: 0 2px 12px rgba(27,52,98,.06); }
+.step-num { width: 44px; height: 44px; background: var(--navy); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 18px; font-weight: 900; color: white; margin-bottom: 18px; }
+
+.contact-section { background: var(--navy2); }
+.contact-card { background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.1); border-radius: 18px; padding: 48px; display: flex; align-items: center; gap: 48px; max-width: 680px; }
+.contact-avatar { width: 80px; height: 80px; background: var(--orange); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 30px; font-weight: 900; color: white; flex-shrink: 0; }
+
+.deploy-pills { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 28px; }
+.pill { background: rgba(27,52,98,.06); border: 1.5px solid var(--border); color: var(--navy); font-size: 13px; font-weight: 600; padding: 7px 16px; border-radius: 100px; }
+
+@media(max-width:900px){
+  .features-grid,.risks-grid,.steps-grid{ grid-template-columns:1fr 1fr; }
+  .impl-track{ grid-template-columns:1fr; }
+  .impl-arrow{ display:none; }
+  .inv-hero-grid{ grid-template-columns:1fr; }
+  .inv-hero-divider{ display:none; }
+  .ba-grid,.includes-grid{ grid-template-columns:1fr; }
+  .stats-grid{ grid-template-columns:1fr 1fr; }
+  .config-grid{ grid-template-columns:1fr; }
+  .config-row{ border-right:none!important; }
+  .contact-card{ flex-direction:column; text-align:center; }
+  .header-badge{ display:none; }
+  .addons-grid3{ grid-template-columns:1fr; }
+}
+@media(max-width:600px){
+  .section{ padding:52px 20px; }
+  .cover{ padding:64px 20px; }
+  .features-grid,.risks-grid,.steps-grid,.stats-grid{ grid-template-columns:1fr; }
+  .header-bar{ padding:12px 20px; }
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header-bar no-print">
+  <div>
+    <div class="header-logo-name">GI Proyectos</div>
+    <span class="header-logo-sub">BACORD by ZENTTRA</span>
+  </div>
+  <div style="display:flex;align-items:center">
+    <span class="header-badge">PROPUESTA CONFIDENCIAL — UTOPICK LAB S.A.S.</span>
+    <button class="print-btn" onclick="window.print()">Imprimir / PDF</button>
+  </div>
+</header>
+
+<!-- 1. PORTADA -->
+<section class="cover">
+  <div class="container">
+    <div class="cover-overline">Propuesta Comercial · Julio 2026</div>
+    <h1 class="cover-title">Propuesta<br>Comercial<br><em>BACORD</em></h1>
+    <p class="cover-subtitle">El registro electrónico de lotes que elimina el papel y pone la trazabilidad en tiempo real al centro de su operación.</p>
+    <div class="cover-card">
+      <div class="cover-card-title">Preparada para</div>
+      <div class="cover-row"><span class="cr-label">Empresa</span><span class="cr-value"><strong style="color:white">UTOPICK LAB S.A.S.</strong> · NIT 901977210-1</span></div>
+      <div class="cover-row"><span class="cr-label">Responsable GI</span><span class="cr-value">Hugo Fernando Rosas F.<br><span style="color:rgba(255,255,255,.4);font-size:12px">Director Comercial</span></span></div>
+      <div class="cover-row"><span class="cr-label">Fecha</span><span class="cr-value">Julio 2026 · Validez 30 días</span></div>
+      <div class="cover-row"><span class="cr-label">Sector</span><span class="cr-value">Cosmético Humano — Productos para uñas</span></div>
+      <div class="cover-row"><span class="cr-label">Ciudad</span><span class="cr-value">Medellín, Antioquia · Barrio Trinidad</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS STRIP -->
+<div class="stats-strip no-print">
+  <div class="stats-grid">
+    <div class="stat-item">
+      <div class="stat-num">60</div>
+      <div class="stat-label">Lotes mensuales a digitalizar</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">3</div>
+      <div class="stat-label">Grupos de producción en alcance</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">0</div>
+      <div class="stat-label">Papel en producción</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">100%</div>
+      <div class="stat-label">Trazabilidad por lote · INVIMA</div>
+    </div>
+  </div>
+</div>
+
+<hr class="div" />
+
+<!-- 2. QUÉ ES BACORD -->
+<section class="section">
+  <div class="container">
+    <div class="overline">La plataforma</div>
+    <h2 class="sec-title">BACORD es el sistema nervioso<br>digital de su producción</h2>
+    <p class="sec-sub">BACORD es una plataforma de Registro Electrónico de Lotes (EBR — Electronic Batch Record) diseñada para la industria cosmética, farmacéutica y de alimentos. Digitaliza y controla todo el proceso desde la orden de fabricación hasta el cierre y liberación del lote, con trazabilidad completa, firmas electrónicas e información en tiempo real. Para UTOPICK — uno de los principales fabricantes nacionales de productos para uñas, con 60 lotes mensuales en papel gestionando tres líneas de formas distintas — BACORD es la plataforma que estandariza el control, elimina el archivo físico y acompaña el crecimiento proyectado. <strong>El laboratorio lo administra directamente</strong>: el equipo de UTOPICK será capacitado para crear, modificar y versionar sus propios formularios de lote sin depender de GI Proyectos para el día a día.</p>
+
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon">📋</div>
+        <div class="feature-name">Ejecución digital del batch</div>
+        <p class="feature-desc">Instrucciones paso a paso, registro de parámetros, confirmación de materiales y captura en tiempo real desde la línea de producción. El operario ejecuta — sin papel, sin tachones.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">✍️</div>
+        <div class="feature-name">Firmas electrónicas</div>
+        <p class="feature-desc">Cada acción registrada con usuario, timestamp y contexto — inmutable y auditable por INVIMA. Elimina correcciones de calidad, tachones y reprocesos por errores de diligenciamiento.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔍</div>
+        <div class="feature-name">Trazabilidad completa</div>
+        <p class="feature-desc">Historial íntegro de materiales, parámetros de proceso, equipos y personal por lote — recuperable en segundos ante auditorías o investigaciones de calidad.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">👥</div>
+        <div class="feature-name">Perfiles y permisos</div>
+        <p class="feature-desc">Operario, supervisor, jefe de producción, analista de calidad, dirección técnica y gerencia. Cada perfil con acceso estrictamente controlado y trazado.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔗</div>
+        <div class="feature-name">Carga desde archivos planos <span style="font-size:10px;font-weight:700;color:var(--green);letter-spacing:.5px">FASE 1</span></div>
+        <p class="feature-desc">La carga inicial de datos maestros se realiza mediante archivos Excel o TXT — sin necesidad de integrar el ERP VISUAL en esta fase. Proceso ágil y sin dependencias técnicas.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">⚙️</div>
+        <div class="feature-name">Integración con ERP <span style="font-size:10px;font-weight:700;color:var(--orange);letter-spacing:.5px">FASE 2</span></div>
+        <p class="feature-desc">Conexión con ERP VISUAL cuando UTOPICK decida avanzar hacia una integración completa. Queda como un proyecto independiente para una segunda fase, sujeto a validación técnica.</p>
+      </div>
+    </div>
+
+    <div class="deploy-pills">
+      <span class="pill">🖥️ On-Premise</span>
+      <span class="pill">☁️ Nube del cliente</span>
+      <span class="pill" style="background:var(--navy);color:white;border-color:var(--navy)">Procaps · Genfar · Prebel · Quibi · Sanofi</span>
+    </div>
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 3. EL PROBLEMA -->
+<section class="section" style="background:var(--lgray)">
+  <div class="container">
+    <div class="overline">El problema</div>
+    <h2 class="sec-title">60 lotes al mes en papel,<br>crecimiento sin control — es un riesgo</h2>
+    <p class="sec-sub">UTOPICK gestiona la fabricación de productos para uñas en tres líneas de formas distintas — polvos, semisólidos y líquidos — con batch records completamente en papel, almacenados en carpetas físicas. El crecimiento acelerado de la producción y la ampliación de turnos están haciendo que el control manual sea cada vez más difícil de sostener.</p>
+
+    <div class="risks-grid" style="margin-bottom:36px">
+      <div class="risk-card">
+        <div style="font-size:28px;margin-bottom:12px">📁</div>
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px">60 carpetas físicas al mes</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.6">Cada lote genera entre 5 y 7 hojas de batch record manual, almacenado en carpetas físicas. Ante una auditoría de INVIMA o una investigación interna, recuperar la historia de un lote puede tomar horas. El volumen crece junto con la producción.</p>
+      </div>
+      <div class="risk-card">
+        <div style="font-size:28px;margin-bottom:12px">✏️</div>
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px">Errores, tachones y reprocesos</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.6">El diligenciamiento manual genera errores de escritura, tachones y campos incompletos que Calidad debe corregir en papel. Cada corrección implica tiempo, retraso y riesgo de inconsistencia en la trazabilidad del lote.</p>
+      </div>
+      <div class="risk-card">
+        <div style="font-size:28px;margin-bottom:12px">📈</div>
+        <div style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:8px">Crecimiento sin escala digital</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.6">La ampliación de turnos y el aumento de volumen exigen más personal solo para diligenciar y revisar papel. Sin un sistema digital, cada nuevo lote agrega carga manual — un modelo que no escala con el crecimiento proyectado de UTOPICK.</p>
+      </div>
+    </div>
+
+    <div class="ba-grid">
+      <div class="ba-card before">
+        <div class="ba-head"><span class="ba-badge before">Sin BACORD</span></div>
+        <ul class="ba-list">
+          <li>Batch records generados en papel — entre 5 y 7 hojas por lote, almacenados en carpetas físicas sin índice digital</li>
+          <li>Diligenciamiento manual con riesgo de tachones, campos vacíos y correcciones de Calidad hoja por hoja</li>
+          <li>Sin visibilidad en tiempo real del estado de los 60 lotes mensuales en curso</li>
+          <li>Trazabilidad fragmentada entre tres líneas de producción con procesos distintos</li>
+          <li>El crecimiento de la producción amplía proporcionalmente el volumen de papel y el tiempo invertido en revisiones</li>
+        </ul>
+      </div>
+      <div class="ba-card after">
+        <div class="ba-head"><span class="ba-badge after">Con BACORD</span></div>
+        <ul class="ba-list">
+          <li>Ejecución digital con firma electrónica en cada paso — registro inmutable, sin tachones, sin correcciones en papel</li>
+          <li>Los 60 lotes mensuales centralizados, consultables en segundos desde cualquier dispositivo</li>
+          <li>Revisión por excepción: Calidad interviene solo donde el sistema señala inconsistencias</li>
+          <li>Dashboard en tiempo real con estado de producción por grupo, por línea y por lote</li>
+          <li>Base de datos estructurada lista para crecer en volumen sin agregar carga operativa proporcional</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 4. CASOS DE REFERENCIA -->
+<section class="section">
+  <div class="container">
+    <div class="overline">Clientes de referencia</div>
+    <h2 class="sec-title">Laboratorios que ya operan<br>con BACORD en Colombia</h2>
+    <p class="sec-sub">Estos son algunos de los proyectos activos — distintos sectores, distintas escalas, el mismo resultado: operación digital con trazabilidad completa.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
+
+      <div style="background:white;border-radius:16px;border:1.5px solid var(--border);overflow:hidden;box-shadow:0 2px 16px rgba(27,52,98,.07)">
+        <div style="background:var(--navy);padding:24px 24px 20px;text-align:center">
+          <div style="font-size:22px;font-weight:900;color:white;letter-spacing:-0.5px;line-height:1">PROCAPS</div>
+          <div style="font-size:10px;font-weight:600;color:var(--lb);letter-spacing:2px;text-transform:uppercase;margin-top:4px">GROUP</div>
+        </div>
+        <div style="padding:22px 22px 24px">
+          <div style="font-size:10.5px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px">Producción · Integración avanzada</div>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px">
+            <li style="display:flex;gap:9px;font-size:13px;color:var(--text);line-height:1.5"><span style="color:var(--navy);font-weight:700;flex-shrink:0;margin-top:1px">→</span>Implementación en planta de hormogel</li>
+            <li style="display:flex;gap:9px;font-size:13px;color:var(--text);line-height:1.5"><span style="color:var(--navy);font-weight:700;flex-shrink:0;margin-top:1px">→</span>Integración con SAP y equipos del batch record</li>
+            <li style="display:flex;gap:9px;font-size:13px;color:var(--text);line-height:1.5"><span style="color:var(--navy);font-weight:700;flex-shrink:0;margin-top:1px">→</span>Captura de datos vía IoT desde equipos de producción</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background:white;border-radius:16px;border:1.5px solid var(--border);overflow:hidden;box-shadow:0 2px 16px rgba(27,52,98,.07)">
+        <div style="background:linear-gradient(135deg,#d95f0a,#ef9422);padding:24px 24px 20px;text-align:center">
+          <div style="font-size:22px;font-weight:900;color:white;letter-spacing:-0.5px;line-height:1">Quibi</div>
+          <div style="font-size:10px;font-weight:600;color:rgba(255,255,255,.75);letter-spacing:2px;text-transform:uppercase;margin-top:4px">BPM · BPL</div>
+        </div>
+        <div style="padding:22px 22px 24px">
+          <div style="font-size:10.5px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:12px">Expansión · Integración ERP</div>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:9px">
+            <li style="display:flex;gap:9px;font-size:13px;color:var(--text);line-height:1.5"><span style="color:#d95f0a;font-weight:700;flex-shrink:0;margin-top:1px">→</span>En expansión activa a todas las formas farmacéuticas</li>
+            <li style="display:flex;gap:9px;font-size:13px;color:var(--text);line-height:1.5"><span style="color:#d95f0a;font-weight:700;flex-shrink:0;margin-top:1px">→</span>Integración de BACORD con el ERP de la compañía</li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="background:white;border-radius:16px;border:2px dashed #b0bfd4;overflow:hidden;box-shadow:0 2px 16px rgba(27,52,98,.05);position:relative">
+        <div style="background:linear-gradient(135deg,#1b3462,#2a4f8f);padding:24px 24px 20px;text-align:center;position:relative">
+          <div style="position:absolute;top:10px;right:12px;background:var(--orange);color:white;font-size:9px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase;padding:3px 9px;border-radius:20px">Próximamente</div>
+          <div style="font-size:20px;font-weight:900;color:white;letter-spacing:-0.5px;line-height:1">UTOPICK</div>
+          <div style="font-size:10px;font-weight:600;color:rgba(255,255,255,.6);letter-spacing:2px;text-transform:uppercase;margin-top:4px">LAB S.A.S.</div>
+        </div>
+        <div style="padding:22px 22px 24px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:14px">
+          <div style="width:44px;height:44px;border-radius:50%;background:var(--lgray);border:2px dashed #b0bfd4;display:flex;align-items:center;justify-content:center;font-size:22px">🔒</div>
+          <p style="font-size:13px;color:var(--muted);line-height:1.6;margin:0">Este lugar está reservado para UTOPICK.<br>La decisión de sumarse a los laboratorios colombianos que ya operan con BACORD está en sus manos.</p>
+          <div style="background:var(--xlb);border:1px solid var(--lb);border-radius:8px;padding:10px 14px;width:100%">
+            <div style="font-size:11.5px;font-weight:700;color:var(--navy);line-height:1.5">¿Será UTOPICK el próximo en digitalizar su operación?</div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 5. PERFIL UTOPICK -->
+<section class="section">
+  <div class="container">
+    <div class="overline">Configuración del cliente</div>
+    <h2 class="sec-title">Esta propuesta está construida<br>sobre la operación real de UTOPICK</h2>
+    <p class="sec-sub">Cada componente, precio y condición de esta propuesta refleja la situación actual de UTOPICK LAB S.A.S. — no es una propuesta genérica. El equipo de GI Proyectos verificó el ajuste funcional durante la demostración: <strong>la solución respondió al crecimiento proyectado y superó las expectativas</strong> del equipo. La parametrización inicial cubre las tres líneas de producción activas.</p>
+
+    <div class="config-card">
+      <div class="config-header">
+        <div style="font-size:22px">💅</div>
+        <div>
+          <div style="font-size:15px;font-weight:700;color:white">UTOPICK LAB S.A.S. · NIT 901977210-1</div>
+          <div style="font-size:12px;color:rgba(255,255,255,.7);margin-top:2px">Perfil validado · Julio 2026</div>
+        </div>
+      </div>
+      <div class="config-grid">
+        <div class="config-row">
+          <span class="config-lbl">Sector</span>
+          <span class="config-val">Cosmético Humano — Productos para uñas (marca propia + maquila)</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Ubicación</span>
+          <span class="config-val">Carrera 57 #28-53, Barrio Trinidad, Medellín</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Planta</span>
+          <span class="config-val">1 planta de producción</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Tier BACORD</span>
+          <span class="config-val" style="color:var(--green);font-weight:700">GROWTH — 3 grupos activos (capacidad incluida)</span>
+        </div>
+        <div class="config-row full">
+          <span class="config-lbl">Grupos de producción</span>
+          <span class="config-val">
+            <strong>Grupo 1:</strong> Polvos — Sólidos (ej. Moldeador Polygel) &nbsp;|&nbsp;
+            <strong>Grupo 2:</strong> Semisólidos — Cremas y Gel &nbsp;|&nbsp;
+            <strong>Grupo 3:</strong> Líquidos
+          </span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Lotes mensuales</span>
+          <span class="config-val">~60 batch records / mes (entre 5 y 7 hojas c/u actualmente en papel)</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Usuarios involucrados</span>
+          <span class="config-val">Producción, Calidad, Dirección Técnica y Operaciones</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">ERP</span>
+          <span class="config-val">VISUAL <em style="color:var(--muted);font-size:12px">— sin integración en Fase 1; carga inicial por archivos planos</em></span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">LIMS</span>
+          <span class="config-val" style="color:var(--muted);font-style:italic">No implementado</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Gestión documental</span>
+          <span class="config-val" style="color:var(--muted);font-style:italic">No implementada</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Conectividad</span>
+          <span class="config-val">WiFi disponible en planta</span>
+        </div>
+        <div class="config-row">
+          <span class="config-lbl">Despliegue</span>
+          <span class="config-val">On-Premise o nube del cliente — a definir en el kick-off</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- BR structure highlight -->
+    <div style="margin-top:24px;background:var(--lgray);border-radius:14px;padding:24px 28px;border-left:4px solid var(--navy)">
+      <div style="font-size:12px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:14px">Estructura del Batch Record más complejo — Moldeador Polygel</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+        <div style="background:white;border-radius:10px;padding:14px 16px;border:1px solid var(--border)">
+          <div style="font-size:11px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Etapa 1 — Despeje de línea · Fabricación · Envasado</div>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:5px">
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Despeje de línea</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Pesaje de materias primas</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Identificación de MP y equipos / Rótulos</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Despeje línea fabricación</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Instrucciones de fabricación</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Parámetros fisicoquímicos</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Despeje línea área envasado</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Requisición de material de empaque</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Envasado</li>
+          </ul>
+        </div>
+        <div style="background:white;border-radius:10px;padding:14px 16px;border:1px solid var(--border)">
+          <div style="font-size:11px;font-weight:700;color:var(--orange);text-transform:uppercase;letter-spacing:1px;margin-bottom:8px">Etapa 2 — Control de peso · Acondicionamiento</div>
+          <ul style="list-style:none;padding:0;margin:0;display:flex;flex-direction:column;gap:5px">
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Despeje línea acondicionamiento</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Requisición materias de acondicionamiento</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Acondicionamiento</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Control de peso de acondicionamiento</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Embalaje</li>
+            <li style="font-size:12.5px;color:var(--muted);padding-left:14px;position:relative"><span style="position:absolute;left:0;color:var(--navy);font-weight:700">·</span>Liberación de producto</li>
+          </ul>
+        </div>
+      </div>
+      <p style="font-size:12px;color:var(--muted);margin-top:12px;line-height:1.6">Esta estructura de 15 formularios en 2 etapas corresponde al producto más complejo. GI Proyectos la usará como referencia de parametrización base para el Grupo 1 (Polvos). Los grupos 2 y 3 se levantan durante la fase de diseño.</p>
+    </div>
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 6. COMPONENTE 1: IMPLEMENTACIÓN -->
+<section class="section" style="background:var(--white)">
+  <div class="container">
+    <div class="overline">Componente 1 de 2</div>
+
+    <div class="comp-header">
+      <div class="comp-num">1</div>
+      <div>
+        <div class="comp-title">Fee de implementación</div>
+        <div class="comp-subtitle">Pago único · Cubre el despliegue completo de la plataforma para los 3 grupos de UTOPICK</div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th style="width:36%">Componente</th>
+            <th>Descripción</th>
+            <th class="td-r" style="width:20%">Valor (sin IVA)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Plataforma base BACORD</strong></td>
+            <td>Despliegue del entorno, arquitectura de roles y perfiles, configuración técnica base, soporte de arranque y documentación de validación (CSV/IQ/OQ/PQ) requerida por INVIMA. Se paga una sola vez — cubre la planta completa de UTOPICK.</td>
+            <td class="td-r">$ 14,000,000</td>
+          </tr>
+          <tr>
+            <td><strong>Grupo 1 — Polvos (Sólidos)</strong> <span class="note-tag">GROWTH G1</span></td>
+            <td>GI Proyectos construye en BACORD todos los formularios de lote para la línea de sólidos de UTOPICK, tomando como referencia la estructura del Moldeador Polygel: 2 etapas, 15 formularios. Incluye despeje de línea, pesaje de MP, instrucciones de fabricación, parámetros fisicoquímicos, envasado, acondicionamiento y liberación de producto, con firmas electrónicas en cada paso.</td>
+            <td class="td-r">$ 18,000,000</td>
+          </tr>
+          <tr>
+            <td><strong>Grupo 2 — Semisólidos (Cremas + Gel)</strong> <span class="note-tag">GROWTH G2</span></td>
+            <td>GI Proyectos parametriza los formularios de lote para la línea de semisólidos. El proceso de cremas y gel comparte similitudes de mezcla y llenado pero tiene sus propias instrucciones y puntos de control. El levantamiento detallado se realiza en la fase de diseño junto con el equipo de Dirección Técnica.</td>
+            <td class="td-r">$ 13,000,000</td>
+          </tr>
+          <tr>
+            <td><strong>Grupo 3 — Líquidos</strong> <span class="note-tag">GROWTH G3</span></td>
+            <td>GI Proyectos parametriza los formularios de lote para la línea de líquidos. Estructura definida durante la fase de diseño con base en el proceso productivo de UTOPICK para esta familia de productos.</td>
+            <td class="td-r">$ 13,000,000</td>
+          </tr>
+          <tr class="total">
+            <td colspan="2"><strong>TOTAL IMPLEMENTACIÓN</strong> <span style="font-weight:400;font-size:12px">· Sin IVA</span></td>
+            <td class="td-r">$ 58,000,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background:var(--xlb);border:1.5px solid var(--lb);border-radius:12px;padding:16px 20px;margin-bottom:32px;display:flex;gap:12px;align-items:flex-start">
+      <span style="font-size:17px;flex-shrink:0">📌</span>
+      <p style="font-size:13px;color:var(--navy);line-height:1.65;margin:0"><strong>Alcance de la implementación:</strong> La Fase 1 contempla la digitalización del batch record para los tres grupos sin integración con el ERP VISUAL. La carga inicial de datos maestros (referencias, materiales, proveedores) se realiza mediante archivos planos (Excel/TXT), sin requerir desarrollos de integración. En caso de requerirse grupos adicionales, formas farmacéuticas o procesos no contemplados, serán evaluados y cotizados de forma independiente.</p>
+    </div>
+
+    <!-- CSV / IQ / OQ / PQ -->
+    <h3 style="font-size:15px;font-weight:800;color:var(--navy);margin-bottom:6px;margin-top:8px">Documentación de validación incluida <span style="font-weight:400;font-size:13px;color:var(--muted)">— CSV · IQ · OQ · PQ</span></h3>
+    <p style="color:var(--muted);font-size:13.5px;line-height:1.65;margin-bottom:20px">La implementación de BACORD incluye la documentación de validación del sistema requerida por INVIMA. GI Proyectos entrega el paquete completo de validación — lo que normalmente representa un costo adicional con otros proveedores.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:32px">
+      <div style="background:var(--navy);border-radius:12px;padding:18px 16px">
+        <div style="font-size:11px;font-weight:700;color:var(--lb);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">CSV</div>
+        <div style="font-size:13px;font-weight:700;color:white;margin-bottom:8px">Validación del sistema computarizado</div>
+        <p style="font-size:12px;color:rgba(255,255,255,.6);line-height:1.55;margin:0">Plan maestro de validación, especificaciones funcionales y técnicas, gestión del ciclo de vida del sistema según GAMP 5.</p>
+      </div>
+      <div style="background:var(--gdark);border-radius:12px;padding:18px 16px">
+        <div style="font-size:11px;font-weight:700;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">IQ</div>
+        <div style="font-size:13px;font-weight:700;color:white;margin-bottom:8px">Calificación de instalación</div>
+        <p style="font-size:12px;color:rgba(255,255,255,.6);line-height:1.55;margin:0">Verificación de que la plataforma fue instalada correctamente según las especificaciones del fabricante en el entorno de UTOPICK.</p>
+      </div>
+      <div style="background:#1a4f72;border-radius:12px;padding:18px 16px">
+        <div style="font-size:11px;font-weight:700;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">OQ</div>
+        <div style="font-size:13px;font-weight:700;color:white;margin-bottom:8px">Calificación de operación</div>
+        <p style="font-size:12px;color:rgba(255,255,255,.6);line-height:1.55;margin:0">Pruebas documentadas de que el sistema opera dentro de los límites y especificaciones funcionales definidos — incluyendo flujos de aprobación y firmas electrónicas.</p>
+      </div>
+      <div style="background:#5c3a1a;border-radius:12px;padding:18px 16px">
+        <div style="font-size:11px;font-weight:700;color:rgba(255,255,255,.6);text-transform:uppercase;letter-spacing:1.5px;margin-bottom:8px">PQ</div>
+        <div style="font-size:13px;font-weight:700;color:white;margin-bottom:8px">Calificación de desempeño</div>
+        <p style="font-size:12px;color:rgba(255,255,255,.6);line-height:1.55;margin:0">Evidencia documentada de que el sistema opera de manera consistente y reproducible con los procesos reales de producción de UTOPICK.</p>
+      </div>
+    </div>
+
+    <!-- Infraestructura -->
+    <h3 style="font-size:15px;font-weight:800;color:var(--navy);margin-bottom:6px;margin-top:8px">Requisitos de infraestructura <span style="font-weight:400;font-size:13px;color:var(--muted)">— prerequisito para la implementación</span></h3>
+    <p style="color:var(--muted);font-size:13.5px;line-height:1.65;margin-bottom:20px">BACORD requiere siempre <strong style="color:var(--navy)">dos ambientes separados</strong>. UTOPICK puede elegir entre dos modalidades de despliegue — la decisión se toma en el kick-off.</p>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:24px">
+      <div style="background:var(--lgray);border-radius:10px;padding:16px 18px;border-left:4px solid var(--navy)">
+        <div style="font-size:12px;font-weight:700;color:var(--navy);margin-bottom:6px">🧪 Ambiente de pruebas</div>
+        <p style="font-size:12.5px;color:var(--muted);line-height:1.55;margin:0">Configuración inicial, validación de formularios con el equipo de Dirección Técnica y verificación de nuevas actualizaciones antes de aplicarlas a producción.</p>
+      </div>
+      <div style="background:var(--gfill);border-radius:10px;padding:16px 18px;border-left:4px solid var(--green)">
+        <div style="font-size:12px;font-weight:700;color:var(--gdark);margin-bottom:6px">🚀 Ambiente de producción</div>
+        <p style="font-size:12.5px;color:var(--gdark);line-height:1.55;margin:0">Réplica de la configuración validada en pruebas, con los datos reales de operación de UTOPICK. Es el ambiente activo donde el equipo ejecuta los batch records.</p>
+      </div>
+    </div>
+
+    <p style="font-size:11.5px;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:2px;margin-bottom:14px">Opciones de despliegue — a definir en el kick-off</p>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px">
+
+      <div style="background:white;border:1.5px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(27,52,98,.06)">
+        <div style="background:var(--navy);padding:14px 20px;display:flex;align-items:center;gap:10px">
+          <span style="font-size:17px">🖥️</span>
+          <div>
+            <div style="font-size:13px;font-weight:700;color:white">On-Premise</div>
+            <div style="font-size:11px;color:var(--lb);margin-top:2px">Servidor físico de UTOPICK</div>
+          </div>
+        </div>
+        <div style="padding:16px 18px;font-size:12.5px;color:var(--muted);line-height:1.6">Control total del entorno, seguridad y datos locales. Requiere servidor Windows Server 2016+, 8GB RAM, 512GB disco, IIS 7+, .NET 4.7+.</div>
+      </div>
+
+      <div style="background:white;border:1.5px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(27,52,98,.06)">
+        <div style="background:linear-gradient(135deg,#1b6ca8,#2a8fd4);padding:14px 20px;display:flex;align-items:center;gap:10px">
+          <span style="font-size:17px">☁️</span>
+          <div>
+            <div style="font-size:13px;font-weight:700;color:white">Nube del cliente</div>
+            <div style="font-size:11px;color:rgba(255,255,255,.75);margin-top:2px">AWS, Azure, Google Cloud u otro</div>
+          </div>
+        </div>
+        <div style="padding:16px 18px;font-size:12.5px;color:var(--muted);line-height:1.6">Mismas especificaciones técnicas que On-Premise. UTOPICK gestiona la infraestructura de nube, disponibilidad y backups.</div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 7. COMPONENTE 2: SUSCRIPCIÓN -->
+<section class="section">
+  <div class="container">
+    <div class="overline">Componente 2 de 2</div>
+
+    <div class="comp-header">
+      <div class="comp-num">2</div>
+      <div>
+        <div class="comp-title">Suscripción anual</div>
+        <div class="comp-subtitle">Recurrente · Garantiza acceso continuo a la plataforma, actualizaciones y soporte especializado</div>
+      </div>
+    </div>
+
+    <div class="growth-banner">
+      <div class="growth-banner-top">
+        <div>
+          <div class="growth-banner-badge">Plan GROWTH · UTOPICK</div>
+          <div class="growth-banner-price">$22,000,000</div>
+          <div class="growth-banner-price-sub">COP / año · sin IVA · facturado anualmente desde el go-live</div>
+        </div>
+        <p class="growth-banner-desc">
+          El plan <strong style="color:white">GROWTH</strong> está diseñado para laboratorios con operaciones en crecimiento. Cubre hasta <strong style="color:var(--yellow)">3 grupos de producción activos</strong> — exactamente los tres grupos de UTOPICK — con usuarios ilimitados. Incluye actualizaciones continuas y soporte técnico especializado durante toda la vigencia. <strong style="color:var(--yellow)">El precio del plan se ajusta anualmente según el IPC.</strong>
+        </p>
+      </div>
+    </div>
+
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:28px">
+      <div style="background:var(--lgray);border:1.5px solid var(--border);border-radius:12px;padding:20px 22px;border-left:4px solid var(--navy)">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--navy);margin-bottom:8px">Compromiso mínimo</div>
+        <p style="font-size:13.5px;color:var(--text);line-height:1.65;margin-bottom:0">La contratación de la suscripción es <strong>obligatoria durante los primeros 12 meses</strong> contados desde la salida a producción.</p>
+      </div>
+      <div style="background:var(--lgray);border:1.5px solid var(--border);border-radius:12px;padding:20px 22px;border-left:4px solid var(--orange)">
+        <div style="font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:1.5px;color:var(--orange);margin-bottom:8px">Ajuste anual IPC</div>
+        <p style="font-size:13.5px;color:var(--text);line-height:1.65;margin-bottom:0">A partir del segundo año, el valor de la suscripción se ajusta anualmente de acuerdo con el <strong>Índice de Precios al Consumidor (IPC)</strong> vigente certificado por el DANE.</p>
+      </div>
+    </div>
+
+    <div class="includes-grid">
+      <div class="include-item">
+        <span class="include-check">✓</span>
+        <div>
+          <div class="include-title">Acceso completo a la plataforma</div>
+          <div class="include-desc">Todos los módulos activos — ejecución de batch, firmas electrónicas, audit trail, dashboard y reportes.</div>
+        </div>
+      </div>
+      <div class="include-item">
+        <span class="include-check">✓</span>
+        <div>
+          <div class="include-title">Actualizaciones continuas</div>
+          <div class="include-desc">Nuevas funcionalidades y mejoras de seguridad incluidas sin costo adicional durante la vigencia.</div>
+        </div>
+      </div>
+      <div class="include-item">
+        <span class="include-check">✓</span>
+        <div>
+          <div class="include-title">Soporte técnico especializado</div>
+          <div class="include-desc">Canal dedicado con el equipo de GI Proyectos para incidencias, configuraciones y ajustes.</div>
+        </div>
+      </div>
+      <div class="include-item">
+        <span class="include-check">✓</span>
+        <div>
+          <div class="include-title">Usuarios ilimitados</div>
+          <div class="include-desc">Sin límite de usuarios simultáneos — Producción, Calidad, Dirección Técnica y Operaciones.</div>
+        </div>
+      </div>
+      <div class="include-item highlight">
+        <span class="include-check">★</span>
+        <div>
+          <div class="include-title">3 grupos incluidos en el plan</div>
+          <div class="include-desc">Polvos, Semisólidos y Líquidos — todos los grupos activos de UTOPICK cubiertos en este tier.</div>
+        </div>
+      </div>
+      <div class="include-item highlight">
+        <span class="include-check">★</span>
+        <div>
+          <div class="include-title">Autonomía total del laboratorio</div>
+          <div class="include-desc">UTOPICK puede crear, versionar y ajustar sus formularios sin depender de GI Proyectos.</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 8. ADD-ONS -->
+<section class="section" style="background:var(--lgray)">
+  <div class="container">
+    <div class="overline">Opcionales · No incluidos en los componentes 1 y 2</div>
+    <h2 class="sec-title">Módulos adicionales disponibles</h2>
+    <p class="sec-sub">Los siguientes módulos son <strong>opcionales y no están incluidos</strong> en el fee de implementación ni en la suscripción anual. Se cotizan y contratan de forma independiente según las necesidades de UTOPICK en cada etapa de su desarrollo.</p>
+
+    <!-- ERP Integration -->
+    <h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:14px;text-transform:uppercase;letter-spacing:1px">Integración con ERP VISUAL — Fase 2</h3>
+    <div class="table-wrap" style="margin-bottom:32px">
+      <table>
+        <thead>
+          <tr>
+            <th>Paquete</th>
+            <th>Alcance</th>
+            <th class="td-r">Inversión estimada</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Integración básica</strong></td>
+            <td>Sincronización unidireccional de órdenes de producción desde VISUAL hacia BACORD. Carga automática de referencias y materiales.</td>
+            <td class="td-r">A cotizar</td>
+          </tr>
+          <tr>
+            <td><strong>Integración bidireccional</strong></td>
+            <td>Sincronización en ambas direcciones — consumos de materiales, estado de lotes y datos de producción retroalimentan VISUAL en tiempo real.</td>
+            <td class="td-r">A cotizar</td>
+          </tr>
+          <tr>
+            <td><strong>Integración + LIMS</strong></td>
+            <td>Conexión adicional con sistema LIMS si UTOPICK implementa uno en el futuro. Incluye flujo de resultados analíticos hacia el batch record.</td>
+            <td class="td-r">A cotizar</td>
+          </tr>
+          <tr>
+            <td><strong>Captura automática de equipos</strong></td>
+            <td>Conexión con equipos de producción para captura de datos en tiempo real (balance, viscosímetro, mezcladora). Requiere evaluación técnica por equipo.</td>
+            <td class="td-r">A cotizar</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- AI Modules -->
+    <h3 style="font-size:14px;font-weight:700;color:var(--navy);margin-bottom:14px;text-transform:uppercase;letter-spacing:1px">Módulos de inteligencia artificial</h3>
+    <div class="addons-grid3">
+      <div class="addon-card">
+        <div class="addon-lbl">Análisis predictivo</div>
+        <div class="addon-price">A cotizar <span></span></div>
+        <p class="addon-desc">Detección temprana de desviaciones de proceso con base en patrones históricos de lotes. Alertas antes de que se conviertan en no conformidades.</p>
+      </div>
+      <div class="addon-card">
+        <div class="addon-lbl">Auditoría inteligente</div>
+        <div class="addon-price">A cotizar <span></span></div>
+        <p class="addon-desc">Revisión asistida por IA del audit trail y registros de lotes. Identifica patrones de error recurrentes y genera reportes automáticos para calidad.</p>
+      </div>
+      <div class="addon-card">
+        <div class="addon-lbl">Dashboard ejecutivo IA</div>
+        <div class="addon-price">A cotizar <span></span></div>
+        <p class="addon-desc">KPIs de producción generados automáticamente con tendencias, comparativos entre grupos y proyecciones de eficiencia para la dirección.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 9. PLAN DE IMPLEMENTACIÓN -->
+<section class="section" style="background:var(--navy)">
+  <div class="container">
+    <div class="overline light">Plan de implementación</div>
+    <h2 class="sec-title white">De la reunión de kick-off<br>al go-live en ~12 semanas</h2>
+    <p style="color:rgba(255,255,255,.6);max-width:640px;margin-bottom:44px;font-size:15px;line-height:1.75">El proceso está estructurado en tres fases diseñadas para minimizar la disrupción operativa de UTOPICK y garantizar que el equipo esté capacitado y confiado antes de salir a producción.</p>
+
+    <div class="impl-track">
+      <div class="impl-phase">
+        <div class="impl-phase-num">1</div>
+        <div class="impl-phase-name">Diseño y configuración</div>
+        <div class="impl-phase-duration">Semanas 1–4</div>
+        <ul class="impl-phase-list">
+          <li>Kick-off con Dirección Técnica y Operaciones</li>
+          <li>Levantamiento funcional de los 3 grupos (polvos, semisólidos, líquidos)</li>
+          <li>Revisión detallada del BR de Moldeador Polygel con el equipo de producción</li>
+          <li>Instalación y configuración de ambientes (pruebas + producción)</li>
+          <li>Parametrización inicial de formularios por grupo</li>
+          <li>Carga de datos maestros por archivos planos (referencias, materiales)</li>
+        </ul>
+      </div>
+      <div class="impl-arrow"><span>→</span></div>
+      <div class="impl-phase">
+        <div class="impl-phase-num">2</div>
+        <div class="impl-phase-name">Validación y capacitación</div>
+        <div class="impl-phase-duration">Semanas 5–8</div>
+        <ul class="impl-phase-list">
+          <li>Pruebas funcionales con usuarios clave (Producción, Calidad, DT)</li>
+          <li>Ajustes y refinamiento de formularios según retroalimentación</li>
+          <li>Capacitación al equipo de producción por turno</li>
+          <li>Capacitación a Calidad y Dirección Técnica en revisión y aprobación</li>
+          <li>Ejecución de pruebas IQ/OQ con documentación</li>
+          <li>Validación de flujos de firma electrónica y audit trail</li>
+        </ul>
+      </div>
+      <div class="impl-arrow"><span>→</span></div>
+      <div class="impl-phase">
+        <div class="impl-phase-num">3</div>
+        <div class="impl-phase-name">Go-live y acompañamiento</div>
+        <div class="impl-phase-duration">Semanas 9–12</div>
+        <ul class="impl-phase-list">
+          <li>Ejecución de los primeros lotes en vivo con acompañamiento de GI Proyectos</li>
+          <li>Pruebas PQ con lotes reales de producción</li>
+          <li>Revisión y entrega del paquete de validación CSV/IQ/OQ/PQ</li>
+          <li>Cierre de la implementación y transferencia del sistema</li>
+          <li>Activación de la suscripción anual y soporte ongoing</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Entregables del proyecto -->
+    <div style="margin-top:44px">
+      <div style="font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--lb);margin-bottom:20px">Entregables del proyecto</div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:14px">
+        <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px">
+          <div style="font-size:18px;margin-bottom:10px">🏗️</div>
+          <div style="font-size:13px;font-weight:700;color:white;margin-bottom:6px">Plataforma configurada y activa</div>
+          <p style="font-size:12px;color:rgba(255,255,255,.55);line-height:1.55;margin:0">Los 3 grupos parametrizados en BACORD, ambientes de pruebas y producción funcionando, roles y perfiles asignados.</p>
+        </div>
+        <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px">
+          <div style="font-size:18px;margin-bottom:10px">📄</div>
+          <div style="font-size:13px;font-weight:700;color:white;margin-bottom:6px">Paquete de validación CSV/IQ/OQ/PQ</div>
+          <p style="font-size:12px;color:rgba(255,255,255,.55);line-height:1.55;margin:0">Documentación completa de validación para presentar ante INVIMA en procesos de certificación o auditorías.</p>
+        </div>
+        <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px">
+          <div style="font-size:18px;margin-bottom:10px">📋</div>
+          <div style="font-size:13px;font-weight:700;color:white;margin-bottom:6px">Formularios de lote aprobados</div>
+          <p style="font-size:12px;color:rgba(255,255,255,.55);line-height:1.55;margin:0">Todos los formularios de batch record digitalizados, validados con el equipo de Dirección Técnica y listos para producción.</p>
+        </div>
+        <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px">
+          <div style="font-size:18px;margin-bottom:10px">🎓</div>
+          <div style="font-size:13px;font-weight:700;color:white;margin-bottom:6px">Equipo capacitado</div>
+          <p style="font-size:12px;color:rgba(255,255,255,.55);line-height:1.55;margin:0">Producción, Calidad, Dirección Técnica y Operaciones formados para ejecutar, revisar y administrar BACORD de forma autónoma.</p>
+        </div>
+        <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px">
+          <div style="font-size:18px;margin-bottom:10px">📊</div>
+          <div style="font-size:13px;font-weight:700;color:white;margin-bottom:6px">Manual de administración</div>
+          <p style="font-size:12px;color:rgba(255,255,255,.55);line-height:1.55;margin:0">Guía para que Dirección Técnica pueda crear, versionar y publicar formularios de lote sin necesidad de GI Proyectos.</p>
+        </div>
+        <div style="background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:18px 20px">
+          <div style="font-size:18px;margin-bottom:10px">🔧</div>
+          <div style="font-size:13px;font-weight:700;color:white;margin-bottom:6px">Soporte post-implementación</div>
+          <p style="font-size:12px;color:rgba(255,255,255,.55);line-height:1.55;margin:0">Acompañamiento activo las primeras 4 semanas post go-live para garantizar una transición sin fricciones desde el papel.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Compromisos de UTOPICK -->
+    <div style="margin-top:36px">
+      <div style="font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--lb);margin-bottom:16px">¿Qué necesitamos de su lado?</div>
+      <table style="width:100%;border-collapse:collapse;font-size:14px">
+        <thead>
+          <tr>
+            <th style="background:rgba(255,255,255,.1);color:white;font-weight:600;padding:12px 16px;text-align:left;font-size:13px">Recurso / Rol</th>
+            <th style="background:rgba(255,255,255,.1);color:white;font-weight:600;padding:12px 16px;text-align:left;font-size:13px">Participación esperada</th>
+            <th style="background:rgba(255,255,255,.1);color:white;font-weight:600;padding:12px 16px;text-align:left;font-size:13px">Fase</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr style="border-bottom:1px solid rgba(255,255,255,.08)">
+            <td style="padding:12px 16px;color:white;font-weight:600;background:transparent">Dirección Técnica</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:transparent">Validación de formularios de lote, aprobación de la estructura de los 3 grupos, revisión de la documentación de validación.</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:transparent">Fases 1, 2 y 3</td>
+          </tr>
+          <tr style="border-bottom:1px solid rgba(255,255,255,.08)">
+            <td style="padding:12px 16px;color:white;font-weight:600;background:rgba(255,255,255,.04)">Jefe de Producción</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:rgba(255,255,255,.04)">Levantamiento funcional del proceso por grupo, disponibilidad para pruebas piloto con el equipo de producción.</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:rgba(255,255,255,.04)">Fases 1 y 2</td>
+          </tr>
+          <tr style="border-bottom:1px solid rgba(255,255,255,.08)">
+            <td style="padding:12px 16px;color:white;font-weight:600;background:transparent">Calidad</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:transparent">Revisión de flujos de firma y aprobación, validación del audit trail, aprobación del paquete de validación.</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:transparent">Fases 2 y 3</td>
+          </tr>
+          <tr style="border-bottom:1px solid rgba(255,255,255,.08)">
+            <td style="padding:12px 16px;color:white;font-weight:600;background:rgba(255,255,255,.04)">TI / Infraestructura</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:rgba(255,255,255,.04)">Provisión del servidor o entorno de nube, configuración de red y accesos. Coordinación técnica con GI Proyectos en el kick-off.</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:rgba(255,255,255,.04)">Fase 1</td>
+          </tr>
+          <tr>
+            <td style="padding:12px 16px;color:white;font-weight:600;background:transparent">Operaciones</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:transparent">Coordinación logística del piloto, disponibilidad del equipo de operarios para capacitación por turno.</td>
+            <td style="padding:12px 16px;color:rgba(255,255,255,.7);background:transparent">Fases 2 y 3</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 10. RESUMEN DE INVERSIÓN -->
+<section class="section">
+  <div class="container">
+    <div class="overline">Resumen de inversión</div>
+    <h2 class="sec-title">Inversión total para digitalizar<br>la operación de UTOPICK</h2>
+
+    <div class="inv-hero">
+      <div class="inv-hero-grid">
+        <div class="inv-hero-item">
+          <div class="inv-hero-lbl">Fee de implementación</div>
+          <div class="inv-hero-val">$<em>58</em>M</div>
+          <div class="inv-hero-note">Pago único · Sin IVA</div>
+        </div>
+        <div class="inv-hero-divider"></div>
+        <div class="inv-hero-item">
+          <div class="inv-hero-lbl">Total Año 1</div>
+          <div class="inv-hero-val">$<em>80</em>M</div>
+          <div class="inv-hero-note">Implementación + suscripción · Sin IVA</div>
+        </div>
+        <div class="inv-hero-divider"></div>
+        <div class="inv-hero-item">
+          <div class="inv-hero-lbl">Desde el Año 2</div>
+          <div class="inv-hero-val">$<em>22</em>M</div>
+          <div class="inv-hero-note">Suscripción anual + IPC · Sin IVA</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Concepto</th>
+            <th>Descripción</th>
+            <th class="td-r">Valor (sin IVA)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Plataforma base BACORD</strong></td>
+            <td>Despliegue, configuración técnica y documentación de validación CSV/IQ/OQ/PQ</td>
+            <td class="td-r">$ 14,000,000</td>
+          </tr>
+          <tr>
+            <td><strong>Grupo 1 — Polvos (Sólidos)</strong></td>
+            <td>Parametrización completa de formularios de lote para la línea de sólidos</td>
+            <td class="td-r">$ 18,000,000</td>
+          </tr>
+          <tr>
+            <td><strong>Grupo 2 — Semisólidos (Cremas + Gel)</strong></td>
+            <td>Parametrización completa de formularios de lote para la línea de semisólidos</td>
+            <td class="td-r">$ 13,000,000</td>
+          </tr>
+          <tr>
+            <td><strong>Grupo 3 — Líquidos</strong></td>
+            <td>Parametrización completa de formularios de lote para la línea de líquidos</td>
+            <td class="td-r">$ 13,000,000</td>
+          </tr>
+          <tr class="total">
+            <td colspan="2"><strong>SUBTOTAL IMPLEMENTACIÓN</strong></td>
+            <td class="td-r">$ 58,000,000</td>
+          </tr>
+          <tr>
+            <td><strong>Suscripción anual GROWTH</strong></td>
+            <td>Plan GROWTH — 3 grupos, usuarios ilimitados, actualizaciones y soporte. Ajuste IPC anual desde el Año 2.</td>
+            <td class="td-r">$ 22,000,000 / año</td>
+          </tr>
+          <tr class="total">
+            <td colspan="2"><strong>TOTAL AÑO 1</strong> <span style="font-weight:400;font-size:12px">(implementación + suscripción)</span></td>
+            <td class="td-r">$ 80,000,000</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="background:var(--lgray);border-radius:12px;padding:18px 22px;font-size:13px;color:var(--muted);line-height:1.7">
+      <strong style="color:var(--navy)">Condiciones:</strong> Todos los valores expresados en pesos colombianos (COP), sin IVA. El IVA aplicable es del 19% y se cobra sobre el valor total facturado. La suscripción se factura anualmente a partir del go-live. El ajuste IPC aplica desde el segundo año de la suscripción. Los módulos add-on (integración ERP, IA) son opcionales y se cotizan de forma independiente.
+    </div>
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 11. PRÓXIMOS PASOS -->
+<section class="section" style="background:var(--lgray)">
+  <div class="container">
+    <div class="overline">Próximos pasos</div>
+    <h2 class="sec-title">¿Cómo avanzamos?</h2>
+    <p class="sec-sub">La reunión presencial en Medellín es el siguiente paso. El objetivo: validar la información del formulario, revisar el proceso productivo en detalle, definir el alcance funcional de la Fase 1 y aclarar la arquitectura de instalación con el área de Tecnología.</p>
+
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">1</div>
+        <div style="font-size:15px;font-weight:700;color:var(--navy);margin-bottom:8px">Reunión presencial en Medellín</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.65">Revisión del proceso productivo en planta con Luisa Fernanda (Dirección Técnica), Giordano (Operaciones) y el Jefe de Producción. Validación del alcance funcional y definición de la arquitectura de instalación con TI.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">2</div>
+        <div style="font-size:15px;font-weight:700;color:var(--navy);margin-bottom:8px">Firma del contrato</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.65">Aprobación comercial y firma del contrato de implementación y suscripción. En este momento se define la fecha de kick-off y se coordinan los recursos técnicos de ambas partes.</p>
+      </div>
+      <div class="step-card">
+        <div class="step-num">3</div>
+        <div style="font-size:15px;font-weight:700;color:var(--navy);margin-bottom:8px">Kick-off e inicio de la implementación</div>
+        <p style="font-size:13px;color:var(--muted);line-height:1.65">Reunión formal de arranque con todos los equipos. Comienza la Fase 1 — levantamiento funcional, instalación y parametrización inicial. En ~12 semanas UTOPICK ejecuta su primer lote digital.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="div" />
+
+<!-- 12. CONTACTO -->
+<section class="section contact-section">
+  <div class="container">
+    <div class="overline light">Contacto</div>
+    <h2 class="sec-title white" style="margin-bottom:36px">Hablemos</h2>
+    <div class="contact-card">
+      <div class="contact-avatar">H</div>
+      <div>
+        <div style="font-size:20px;font-weight:800;color:white;margin-bottom:4px">Hugo Fernando Rosas F.</div>
+        <div style="font-size:13px;color:var(--lb);margin-bottom:20px;font-weight:500">Director Comercial · GI Proyectos SAS</div>
+        <div style="display:flex;flex-direction:column;gap:10px">
+          <div style="display:flex;align-items:center;gap:12px">
+            <span style="font-size:15px">📧</span>
+            <span style="font-size:14px;color:rgba(255,255,255,.8)">hfrosas@giproyectos.com</span>
+          </div>
+          <div style="display:flex;align-items:center;gap:12px">
+            <span style="font-size:15px">🌐</span>
+            <span style="font-size:14px;color:rgba(255,255,255,.8)">www.giproyectos.com</span>
+          </div>
+        </div>
+        <div style="margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.1);font-size:12px;color:rgba(255,255,255,.35);line-height:1.6">
+          Propuesta confidencial preparada exclusivamente para UTOPICK LAB S.A.S. · Validez 30 días · Julio 2026
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
